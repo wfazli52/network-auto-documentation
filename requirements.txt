@@ -1,0 +1,4 @@
+nornir==3.*
+nornir-netmiko==1.*
+pyyaml
+pytest

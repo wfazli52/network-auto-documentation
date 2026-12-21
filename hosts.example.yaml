@@ -1,0 +1,3 @@
+# Copy to hosts.yaml. Usernames and passwords go in NET_USER and NET_PASSWORD, never here.
+CORE-SW1: {address: 192.0.2.11, platform: cisco_ios}
+CORE-SW2: {address: 192.0.2.12, platform: cisco_ios}
